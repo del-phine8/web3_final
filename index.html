@@ -1,16 +1,18 @@
 <!doctype html>
 <html lang="en">
+
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>web3_final</title>
   </head>
+
   <body>
     <header>
       <div class="navbar bg-base-100/60 shadow-sm absolute top-0 left-0 w-full z-20">
         <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier">
-          <li><a href="./index.html "class="">Acceuil</a></li>
+          <li><a href="./index.html " class="">Acceuil</a></li>
           <li><a href="./jeu.html">Jeu</a></li>
           <li><a href="./contact.html">Contact</a></li>
         </ul>
@@ -18,27 +20,56 @@
     </header>
     <div id="app"></div>
     <main>
-      <div  class="relative w-full flex items-center justify-center">
+      <div class="relative w-full flex items-center justify-center">
         <!-- image bg -->
         <img src="./img/bg_acceuil1.webp" alt="" class="h-[60vh] object-cover w-full">
         <!-- carre noir pour foncir monimage de fond -->
         <div class="absolute inset-0 bg-black/50"></div>
         <!-- logo trials -->
-        <img src="./img/trials_logo.avif" alt="" class="absolute top-[50%] z-60"> 
+        <img src="./img/trials_logo.avif" alt="" class="absolute top-[50%] z-60">
         <!-- bouton vers page jeu -->
-        <button class="absolute left-[50%] top-[87%] -translate-x-1/2 -translate-y-1/2 btn btn-outline border-white text-white bg-transparent font-courier">
+        <button
+          class="absolute left-[50%] top-[87%] -translate-x-1/2 -translate-y-1/2 btn btn-outline border-white text-white bg-transparent font-courier">
           Joindre la thérapie
         </button>
       </div>
-      <div class="w-full bg-black text-white p-5 flex justify-between">
-        <img src="./img/steam.svg" alt="steam" class="w-10 h-10 brightness-0 invert"> <!-- brightness-0 invert affiche en blanc -->
-        <div>
-          <img src="./img/mature_content.png" alt=""  class="w-[100px] h-auto">
+      <div class="w-full bg-black text-white p-5 flex items-center justify-between gap-6">
+
+        <!-- Grid des logos -->
+        <div class="grid grid-cols-3 gap-x-10 justify-between flex-1 min-w-0 grid-rows-[1fr_auto] h-32">
+
+          <!-- Logos -->
+          <div class="flex justify-start">
+            <img src="./img/steam.svg" class="max-h-16 object-contain brightness-0 invert">
+          </div>
+
+          <div class="flex justify-center">
+            <img src="./img/ps_logo.webp" class="max-h-16 object-contain brightness-0 invert">
+          </div>
+
+          <div class="flex justify-center">
+            <img src="./img/nintendo2.avif" class="max-h-16 object-contain brightness-0 invert">
+          </div>
+
+          <!-- Date de sortie -->
+          <div class="col-start-1 col-span-3 flex items-center gap-3">
+            <p class="font-bebas text-2xl">DATE DE SORTIE</p>
+            <p class="font-bebas text-xl">18 MAI 2023</p>
+          </div>
+
         </div>
+
+        <!-- Mature Content -->
+        <div class="shrink-0">
+          <img src="./img/mature_content.png" class="w-[100px] h-auto">
+        </div>
+
       </div>
-      
+      <iframe class="w-full" height="315" src="https://www.youtube.com/embed/DuKkethkMeo?si=bE5pUdukXJDp9WJL" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
     </main>
     <footer></footer>
     <script type="module" src="/src/main.js"></script>
   </body>
+
 </html>
