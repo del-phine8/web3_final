@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="trials_light">
 
 <head>
   <meta charset="UTF-8" />
@@ -10,9 +10,9 @@
 
 <body>
   <header>
-    <div class="navbar bg-base-100/60 shadow-sm absolute top-0 left-0 w-full z-20">
-      <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier">
-        <li><a href="./index.html " class="">Acceuil</a></li>
+    <div class="navbar bg-black/40 shadow-m absolute top-0 left-0 w-full z-20">
+      <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
+        <li><a href="./index.html " class="text-accent">Acceuil</a></li>
         <li><a href="./jeu.html">Jeu</a></li>
         <li><a href="./contact.html">Contact</a></li>
       </ul>
@@ -21,7 +21,7 @@
   <div id="app"></div>
   <main>
     <div class="hero min-h-screen" style="background-image: url('/img/bg_acceuil1.webp');">
-      <div class="hero-overlay"></div>
+      <div class="hero-overlay bg-black/30"></div>
       <div class="hero-content text-neutral-content text-center">
         <div class="max-w-md">
           <div class="flex items-center justify-center mt-140"><img src="./img/trials_logo.avif" alt="Outlast Trials">
@@ -30,38 +30,13 @@
         </div>
       </div>
     </div>
-    <div class="w-full bg-black text-white p-5 flex items-center justify-between gap-6">
-
       <!-- Grid des logos -->
-      <div class="grid grid-cols-3 gap-x-10 justify-between flex-1 min-w-0 grid-rows-[1fr_auto] h-32">
-
-        <!-- Logos -->
-        <div class="flex justify-start">
-          <img src="./img/steam.svg" class="max-h-16 object-contain brightness-0 invert">
-        </div>
-
-        <div class="flex justify-center">
-          <img src="./img/ps_logo.webp" class="max-h-16 object-contain brightness-0 invert">
-        </div>
-
-        <div class="flex justify-center">
-          <img src="./img/nintendo2.avif" class="max-h-16 object-contain brightness-0 invert">
-        </div>
-
-        <!-- Date de sortie -->
-        <div class="col-start-1 col-span-3 flex items-center gap-3">
-          <p class="font-bebas text-2xl">DATE DE SORTIE</p>
-          <p class="font-bebas text-xl">18 MAI 2023</p>
-        </div>
-
+      <div class="grid grid-cols-4 grid-rows-1 gap-4 place-items-center p-4 bg-black">
+        <div><img src="./img/steam.svg" alt="" class="w-16 h-16 object-contain invert"></div>
+        <div><img src="./img/ps_logo.webp" alt="" class="w-16 h-16 object-contain invert"></div>
+        <div><img src="./img/nintendo2.avif" alt="" class="w-16 h-16 object-contain invert"></div>
+        <div class="row-span-2"><img src="./img/mature_content.png" alt=""></div>
       </div>
-
-      <!-- Mature Content -->
-      <div class="shrink-0">
-        <img src="./img/mature_content.png" class="w-[100px] h-auto">
-      </div>
-
-    </div>
     <iframe class="w-full" height="315" src="https://www.youtube.com/embed/DuKkethkMeo?si=bE5pUdukXJDp9WJL"
       title="YouTube video player" frameborder="0"
       allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
