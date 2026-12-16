@@ -1,6 +1,7 @@
 import './style.css'
 import "./photoswipe.js";
 import "./animations.js";
+import "./contact.js";
 
 import { animationInfo, animationDate, animationTherapie } from "./animations.js";
 
