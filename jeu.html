@@ -15,16 +15,17 @@
     <header>
       <div class="navbar bg-black/40 shadow-m absolute top-0 left-0 w-full z-20">
         <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
-          <li><a href="./index.html " class=" font-[800]">Acceuil</a></li>
+          <li><a href="./index.html " class=" font-[800] hover:text-accent/50 transition-colors duration-200">Acceuil</a></li>
           <li><a href="./jeu.html" class="text-accent font-[800]">Jeu</a></li>
-          <li><a href="./contact.html" class="font-[800]">Contact</a></li>
+          <li><a href="./contact.html" class="font-[800] hover:text-accent/50 transition-colors duration-200">Contact</a></li>
         </ul>
       </div>
     </header>
     <main>
       <div class="min-h-screen bg-black flex flex-col items-center lg:flex-row lg:justify-center lg:gap-16 lg:px-20">
         <div class="pt-17 bg-black"><img src="./img/wewantyou.avif" alt=""></div>
-        <div class="text-white font-courier p-10 text-center lg:w-1/2 lg:text-2xl lg:items-center">
+        <div class="text-white font-courier p-10 text-center lg:w-1/2 lg:text-2xl lg:items-center" id="texte-histoire">
+          <audio id="click" src="./audio/click.mp3"></audio>
           <p>À l'époque de la guerre froide, <span class="text-primary text-xl lg:text-3xl">Murkoff Corporation</span> recrute des gens
             à leur insu pour des expériences de <span class="text-primary text-xl lg:text-3xl">manipulation</span> et de lavage de
             cerveaux.</p><br>
@@ -117,7 +118,7 @@
       <div class="bg-black flex justify-center pt-7 pb-10"><kbd class="kbd kbd-xl font-[800]">SHIFT</kbd></div>
     </main>
     <footer class="footer sm:footer-horizontal footer-center text-white/20 p-4 bg-black pt-10 font-courier">
-      <aside>
+      <aside class="lg:flex">
         <p>Projet étudiant réalisé par Delphine Gagnon.</p>
         <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
         <p>Non affilié aux titulaires des droits.</p>

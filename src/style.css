@@ -51,3 +51,7 @@ html, body {
   background-color: black;
 }
 
+.video-reveal {
+  clip-path: inset(0 0 100% 0);
+}
+

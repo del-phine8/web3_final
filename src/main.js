@@ -1,12 +1,22 @@
 import './style.css'
+import "./photoswipe.js";
 
-import { animationInfo } from "./animations.js";
+import { animationInfo, animationDate } from "./animations.js";
 
-animationInfo("#footer");
+if (document.querySelector("#date") && document.querySelector("#genre")) {
+  animationDate();
+}
 
-import { animationDate } from "./animations.js";
+if (document.querySelector("#info")) {
+  animationInfo();
+}
 
-animationDate("#date");
+import { animationTexte } from "./animations.js";
+
+if (document.querySelector("#texte-histoire")) {
+  animationTexte();
+}
+
 
 
 const video = document.getElementById("trailer");
