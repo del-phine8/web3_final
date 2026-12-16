@@ -13,7 +13,7 @@
 <body>
   <header>
     <div class="navbar bg-black/40 shadow-m absolute top-0 left-0 w-full z-20">
-      <div class="w-40 h-auto p-4"><img src="./img/redbarrel_logo1.avif" alt="Red Barrels"></div>
+      <div class="w-40 h-auto p-4"><img src="./src/assets/img/redbarrel_logo1.avif" alt="Red Barrels"></div>
       <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
         <li><a href="./index.html " class="text-accent font-[800] ">Acceuil</a></li>
         <li><a href="./jeu.html" class="font-[800] hover:text-accent/50 transition-colors duration-200">Jeu</a></li>
@@ -21,22 +21,22 @@
         </li>
       </ul>
       <button class="btn btn-primary" id="btn-lecture"><span class="volume-off"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-volume-off preview-icon"><path d="M16 9a5 5 0 0 1 .95 2.293"/><path d="M19.364 5.636a9 9 0 0 1 1.889 9.96"/><path d="m2 2 20 20"/><path d="m7 7-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11"/><path d="M9.828 4.172A.686.686 0 0 1 11 4.657v.686"/></svg></span></button>
-      <audio id="soundtrack" src="./audio/soundtrack.mp3" loop></audio>
+      <audio id="soundtrack" src="./src/assets/audio/soundtrack.mp3" loop></audio>
     </div>
   </header>
   <div id="app"></div>
   <main>
     <!-- hero -->
-    <div class="hero min-h-screen" style="background-image: url('/img/bg_acceuil.png');">
+    <div class="hero min-h-screen" style="background-image: url('./src/assets/img/bg_acceuil.png');">
       <div class="hero-overlay bg-black/30"></div>
       <div class="hero-content text-neutral-content text-center">
         <div class="max-w-md">
-          <div class="flex items-center justify-center mt-50"><img src="./img/trials_logo.avif" alt="Outlast Trials"
+          <div class="flex items-center justify-center mt-50"><img src="./src/assets/img/trials_logo.avif" alt="Outlast Trials"
               class="brightness-0 invert">
           </div>
           <a href="./jeu.html"><button
               class="btn btn-primary font-courier hover:text-black transition-colors duration-200">Joindre la
-              therapie</button></a>
+              thérapie</button></a>
         </div>
       </div>
     </div>
@@ -47,10 +47,10 @@
           <div class="border-t border-white/40 w-full lg:brightness-0"></div>
           <!-- Grid des logos -->
           <div class="grid grid-cols-4 grid-rows-1 gap-4 place-items-center p-10 bg-black ">
-            <div><img src="./img/steam.svg" alt="" class="w-16 h-16 object-contain invert"></div>
-            <div><img src="./img/ps_logo.webp" alt="" class="w-16 h-16 object-contain invert"></div>
-            <div><img src="./img/nintendo2.avif" alt="" class="w-16 h-16 object-contain invert"></div>
-            <div class="row-span-2"><img src="./img/mature_content.png" alt=""></div>
+            <div><img src="./src/assets/img/steam.svg" alt="" class="w-16 h-16 object-contain invert"></div>
+            <div><img src="./src/assets/img/ps_logo.webp" alt="" class="w-16 h-16 object-contain invert"></div>
+            <div><img src="./src/assets/img/nintendo2.avif" alt="" class="w-16 h-16 object-contain invert"></div>
+            <div class="row-span-2"><img src="./src/assets/img/mature_content.png" alt=""></div>
           </div>
         </div>
         <!-- info sur le jeu -->
@@ -79,7 +79,7 @@
       <div class="relative w-full">
         <div class="border-t border-secondary w-full lg:brightness-0"></div>
         <div class="video-reveal ">
-          <video id="trailer" src="./vid/trailer.webm" class="w-full"></video>
+          <video id="trailer" src="./src/assets/vid/trailer.webm" class="w-full"></video>
         </div>
         
 
