@@ -137,3 +137,17 @@ btnLecture.addEventListener("click", () => {
     }
 
 });
+
+gsap.to("#ligne-reveal", {
+  scaleX: 1,
+  duration: 1.5,
+  ease: "power2.out",
+  transformOrigin: "left center",
+  
+
+  scrollTrigger: {
+    trigger: "#ligne-reveal",
+    start: "bottom 80%",
+    toggleActions: "play none none reverse",
+  }
+});

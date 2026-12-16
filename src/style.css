@@ -54,4 +54,8 @@ html, body {
 .video-reveal {
   clip-path: inset(0 0 100% 0);
 }
+#ligne-reveal {
+  transform: scaleX(0);
+  transform-origin: left;
+}
 
