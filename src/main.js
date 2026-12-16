@@ -1,7 +1,7 @@
 import './style.css'
 import "./photoswipe.js";
 
-import { animationInfo, animationDate } from "./animations.js";
+import { animationInfo, animationDate, animationTherapie } from "./animations.js";
 
 if (document.querySelector("#date") && document.querySelector("#genre")) {
   animationDate();
@@ -17,6 +17,9 @@ if (document.querySelector("#texte-histoire")) {
   animationTexte();
 }
 
+if (document.querySelector("#therapie")) {
+  animationTherapie();
+}
 
 
 const video = document.getElementById("trailer");

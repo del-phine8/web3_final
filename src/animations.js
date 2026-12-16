@@ -98,3 +98,19 @@ export function animationTexte() {
   });
 
 }
+
+export function animationTherapie() {
+
+  ScrollTrigger.create({
+    trigger: "#therapie",
+    start: "top 50%",
+    end: "top",
+    snap: {
+      snapTo: 1,
+      duration: 0.8,
+      ease: "power2.inOut",
+      
+    },
+  });
+
+}
