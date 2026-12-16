@@ -115,10 +115,3 @@ export function animationTherapie() {
 
 }
 
-const musique = document.querySelector("#soundtrack")
-const btnLecture = document.querySelector("#btn-lecture")
-
-btnLecture.addEventListener("click", () => {
-        musique.play();
-        musique.volume = 0.4;
-    })
