@@ -1,19 +1,162 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="trials_light">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>web3_final</title>
+    <title>Outlast Trials - Jeu</title>
   </head>
   <body>
     <div id="app"></div>
     <script type="module" src="/src/main.js"></script>
     <header>
-
-    </header>
+    <div class="navbar bg-black shadow-m absolute top-0 left-0 w-full z-20">
+      <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
+        <li><a href="./index.html " class=" font-[800]">Acceuil</a></li>
+        <li><a href="./jeu.html" class="text-accent font-[800]">Jeu</a></li>
+        <li><a href="./contact.html"class="font-[800]">Contact</a></li>
+      </ul>
+    </div>
+  </header>
     <main>
-
+      <div class="pt-17 bg-black"><img src="./img/wewantyou.avif" alt=""></div>
+      <div class="bg-black text-white font-courier p-10"><p>À l'époque de la guerre froide, Murkoff Corporation recrute des gens à leur insu pour des expériences de manipulation et de lavage de cerveaux.</p><br><p>Dans la facilité de Sinyala, vous devrez accomplir des tâches tout en étant poursuivit par une population expérimentale dont leur unique but est de vous tuer.</p></div>
+      <div class="flex justify-center">
+        <h2 class="font-bebas text-4xl text-primary">Différentes maps</h2>
+      </div>
+      <!-- carousel -->
+      <div class="carousel w-full">
+  <div id="slide1" class="carousel-item relative w-full">
+    <img
+      alt="Station de Police"
+      src="./img/police.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide13" class="btn btn-circle">❮</a>
+      <a href="#slide2" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide2" class="carousel-item relative w-full">
+    <img
+      alt="Orphenage"
+      src="./img/orphenage.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide1" class="btn btn-circle">❮</a>
+      <a href="#slide3" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide3" class="carousel-item relative w-full">
+    <img
+      alt="Fun Park"
+      src="./img/funpark.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide2" class="btn btn-circle">❮</a>
+      <a href="#slide4" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide4" class="carousel-item relative w-full">
+    <img
+      alt="Justice"
+      src="./img/justice.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide3" class="btn btn-circle">❮</a>
+      <a href="#slide5" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide5" class="carousel-item relative w-full">
+    <img
+      alt="Toy Factory"
+      src="./img/toyfactory.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide4" class="btn btn-circle">❮</a>
+      <a href="#slide6" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide6" class="carousel-item relative w-full">
+    <img
+      alt="Docks"
+      src="./img/docks1.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide5" class="btn btn-circle">❮</a>
+      <a href="#slide7" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide7" class="carousel-item relative w-full">
+    <img
+      alt="Downtown"
+      src="./img/dtown.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide6" class="btn btn-circle">❮</a>
+      <a href="#slide8" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide8" class="carousel-item relative w-full">
+    <img
+      alt="Suburbs"
+      src="./img/suburbs.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide7" class="btn btn-circle">❮</a>
+      <a href="#slide9" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide9" class="carousel-item relative w-full">
+    <img
+      alt="Shopping Mall"
+      src="./img/shop.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide8" class="btn btn-circle">❮</a>
+      <a href="#slide10" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide10" class="carousel-item relative w-full">
+    <img
+      alt="Resort"
+      src="./img/resort.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide9" class="btn btn-circle">❮</a>
+      <a href="#slide11" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide11" class="carousel-item relative w-full">
+    <img
+      alt="tele"
+      src="./img/tele.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide10" class="btn btn-circle">❮</a>
+      <a href="#slide12" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide12" class="carousel-item relative w-full">
+    <img
+      alt="Police Farm"
+      src="./img/farm.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide11" class="btn btn-circle">❮</a>
+      <a href="#slide13" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+  <div id="slide13" class="carousel-item relative w-full">
+    <img
+      alt="Bunker"
+      src="./img/bunker.avif"
+      class="w-full" />
+    <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide12" class="btn btn-circle">❮</a>
+      <a href="#slide1" class="btn btn-circle">❯</a>
+    </div>
+  </div>
+</div>
     </main>
     <footer>
       
