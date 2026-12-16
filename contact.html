@@ -1,27 +1,85 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>web3_final</title>
-  </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.js"></script>
-  </body>
+<html lang="en" data-theme="trials_light">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+  <title>Outlast Trials - Acceuil</title>
+</head>
+
+<body>
   <header>
-    <div class="navbar bg-base-100 shadow-sm">
-      <a class="btn btn-ghost text-xl">daisyUI</a>
-      <ul
-        tabindex="-1"
-        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow">
-        <li><a>Item 1</a></li>
-        <li><a>Item 1</a></li>
-        <li><a>Item 1</a></li>
+    <div class="navbar bg-black/40 shadow-m absolute top-0 left-0 w-full z-20">
+      <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
+        <li><a href="./index.html " class=" font-[800]">Acceuil</a></li>
+        <li><a href="./jeu.html" class="font-[800]">Jeu</a></li>
+        <li><a href="./contact.html" class="text-accent font-[800]">Contact</a></li>
       </ul>
     </div>
   </header>
-  <main></main>
-  <footer></footer>
+  <div id="app"></div>
+  <main>
+    <!-- hero -->
+    
+<div class="hero min-h-screen w-full relative">
+
+  <!-- Image de fond -->
+  <img
+    src="./img/contact.avif"
+    alt=""
+    class="absolute inset-0 w-full h-full object-cover"
+  >
+
+  <!-- Overlay sombre -->
+  <div class="absolute inset-0 bg-black/30"></div>
+
+  <!-- Texte par-dessus l'image -->
+  <div class="hero-content relative z-10 text-neutral-content text-center">
+
+    <div class="max-w-md">
+      <div class="text-white font-courier p-10 text-center border-2 border-accent w-full mt-150 bg-black/70">
+        <p class="text-4xl font-[800] font-bebas">On a besoin de</p>
+        <p class="text-4xl font-[800] font-bebas">vous!</p>
+        <p class="font-[800] text-primary">Rejoignez la thérapie</p>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+    <div class="border-b border-secondary w-full"></div>
+
+    <!-- formulaire -->
+    <div class="flex flex-col justify-center items-center w-full">
+      <form id="formulaire-contact" class="flex flex-col gap-4 w-full max-w-3xl p-10 font-courier">
+        <label class="floating-label">
+          <span>Courriel</span>
+          <input type="email" name="courriel" placeholder="Courriel" class="input w-full" required>
+        </label>
+        <label class="floating-label">
+          <span>Sujet</span>
+          <input type="text" name="sujet" placeholder="Sujet" class="input w-full" required>
+        </label>
+        <label class="floating-label">
+          <span>Message</span>
+          <textarea name="message" placeholder="Message" class="textarea w-full" required></textarea>
+        </label>
+        <button type="submit" class="btn btn-primary">Envoyer</button>
+        <div id="retour-envoi" role="alert"></div>
+      </form>
+    </div>
+    </div>
+    <footer class="footer sm:footer-horizontal footer-center text-white/20 p-4 bg-black pt-10 font-courier">
+      <aside>
+        <p>Projet étudiant réalisé par Delphine Gagnon.</p>
+        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+    <script type="module" src="/src/main.js"></script>
+</body>
+
 </html>

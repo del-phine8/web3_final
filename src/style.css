@@ -44,5 +44,10 @@
   --font-courier: "Courier Prime", monospace;
 }
 
-
+html, body {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  background-color: black;
+}
 

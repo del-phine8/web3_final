@@ -1,6 +1,8 @@
 import './style.css'
 import {} from './gsap.js'
 
+
+
 const video = document.getElementById("trailer");
 const bouton = document.getElementById("btn-lecture");
 
