@@ -72,6 +72,7 @@ export function animationTexte() {
   const sonClick = document.querySelector("#click");
   sonClick.volume = 0.4;
 
+  //timeline
   const tl = gsap.timeline();
 
   tableau.lines.forEach((ligne) => {
