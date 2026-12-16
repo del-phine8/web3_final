@@ -11,4 +11,8 @@ const lightbox = new PhotoSwipeLightbox({
     pswpModule: () => import('photoswipe')
 });
 
+lightbox.on('contentLoad', (e) => {
+    console.log("Image demandée :", e.content.data.src);
+});
+
 lightbox.init();
