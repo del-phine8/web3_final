@@ -5,6 +5,7 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script type="module" src="./src/photoswipe.js"></script>
     <title>Outlast Trials - Jeu</title>
   </head>
 
@@ -35,101 +36,85 @@
       <div class="flex justify-center bg-black">
         <h2 class="font-bebas text-4xl text-primary pt-10 pb-10">Thérapies</h2>
       </div>
-      <!-- carousel -->
-      <div class="carousel w-full">
-        <div id="slide1" class="carousel-item relative w-full">
-          <img alt="Station de Police" src="./img/police.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide13" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide2" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide2" class="carousel-item relative w-full">
-          <img alt="Orphenage" src="./img/orphenage.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide1" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide3" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide3" class="carousel-item relative w-full">
-          <img alt="Fun Park" src="./img/funpark.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide2" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide4" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide4" class="carousel-item relative w-full">
-          <img alt="Justice" src="./img/justice.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide3" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide5" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide5" class="carousel-item relative w-full">
-          <img alt="Toy Factory" src="./img/toyfactory.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide4" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide6" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide6" class="carousel-item relative w-full">
-          <img alt="Docks" src="./img/docks1.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide5" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide7" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide7" class="carousel-item relative w-full">
-          <img alt="Downtown" src="./img/dtown.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide6" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide8" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide8" class="carousel-item relative w-full">
-          <img alt="Suburbs" src="./img/suburbs.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide7" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide9" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide9" class="carousel-item relative w-full">
-          <img alt="Shopping Mall" src="./img/shop.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide8" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide10" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide10" class="carousel-item relative w-full">
-          <img alt="Resort" src="./img/resort.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide9" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide11" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide11" class="carousel-item relative w-full">
-          <img alt="tele" src="./img/tele.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide10" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide12" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide12" class="carousel-item relative w-full">
-          <img alt="Police Farm" src="./img/farm.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide11" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide13" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
-        <div id="slide13" class="carousel-item relative w-full">
-          <img alt="Bunker" src="./img/bunker.avif" class="w-full" />
-          <div class="absolute left-5 right-5 top-1/2 flex -translate-y-1/2 transform justify-between">
-            <a href="#slide12" class="btn btn-circle opacity-50">❮</a>
-            <a href="#slide1" class="btn btn-circle opacity-50">❯</a>
-          </div>
-        </div>
+      <!-- Photoswipe-->
+       <div class="pswp-gallery grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 bg-black" id="ma-galerie">
+
+    <!-- Image 1 -->
+    <a href="./img/swipe/gameplay1.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay1.avif"
+             alt="Station de police"
+             class="w-full h-48 object-cover">
+    </a>
+
+    <!-- Image 2 -->
+    <a href="./img/swipe/gameplay2.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay2.avif"
+             alt="Laboratoire"
+             class="w-full h-48 object-cover">
+    </a>
+
+    <!-- Image 3 -->
+    <a href="./img/swipe/gameplay3.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay3.avif"
+             alt="Prison"
+             class="w-full h-48 object-cover">
+    <!-- Image 4 -->
+    <a href="./img/swipe/gameplay4.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay4.avif"
+             alt="Prison"
+             class="w-full h-48 object-cover">
+    <!-- Image 5 -->
+    <a href="./img/swipe/gameplay5.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay5.avif"
+             alt="Prison"
+             class="w-full h-48 object-cover">
+    <!-- Image 6 -->
+    <a href="./img/swipe/gameplay6.avif"
+       data-pswp-width="1920"
+       data-pswp-height="1080"
+       target="_blank">
+
+        <img src="./img/swipe/gameplay6.avif"
+             alt="Prison"
+             class="w-full h-48 object-cover">
+    </a>
       </div>
+      <div class="border-b border-secondary w-full pt-10 bg-black"></div>
       <div class="pt-10 bg-black"></div>
+      <div class="flex justify-center bg-black">
+        <h2 class="font-bebas text-4xl text-primary pt-10">Contrôles</h2>
+      </div>
+      <div class="flex justify-center bg-black font-courier text-white/40">
+        <p>déplacements</p>
+      </div>
+      <div class="flex justify-center p-10 gap-20 bg-black">
+        <kbd class="kbd kbd-xl font-[800]">W</kbd><kbd class="kbd kbd-xl font-[800]">A</kbd><kbd class="kbd kbd-xl font-[800]">s</kbd><kbd class="kbd kbd-xl font-[800]">D</kbd>
+      </div>
+      <p class="font-bebas text-4xl text-primary flex justify-center bg-black">le plus important</p>
+      <div class="flex justify-center bg-black font-courier text-white/40">
+        <p>courir</p>
+      </div>
+      <div class="bg-black flex justify-center pt-7 pb-10"><kbd class="kbd kbd-xl font-[800]">SHIFT</kbd></div>
     </main>
     <footer class="footer sm:footer-horizontal footer-center text-white/20 p-4 bg-black pt-10 font-courier">
       <aside>
