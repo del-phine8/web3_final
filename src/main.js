@@ -1,6 +1,12 @@
 import './style.css'
-import {} from './gsap.js'
 
+import { animationInfo } from "./animations.js";
+
+animationInfo("#footer");
+
+import { animationDate } from "./animations.js";
+
+animationDate("#date");
 
 
 const video = document.getElementById("trailer");
