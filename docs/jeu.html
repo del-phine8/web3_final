@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en" data-theme="trials_light">
+
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/web3_final/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Outlast Trials - Jeu</title>
+    <script type="module" crossorigin src="/web3_final/assets/main-vHXHKe69.js"></script>
+    <link rel="stylesheet" crossorigin href="/web3_final/assets/main-jPGR4huM.css">
+  </head>
+
+  <body>
+    <div id="app"></div>
+    <header>
+      <div class="navbar bg-black/40 shadow-m absolute top-0 left-0 w-full z-20 gap-4">
+        <div class="w-40 h-auto p-4 hidden sm:block"><img src="/web3_final/assets/redbarrel_logo1-DCAbi3YJ.avif" alt="Red Barrels">
+        </div>
+        <ul class="flex items-center justify-center sm:gap-50 gap-25 w-full font-courier text-white">
+          <li><a href="./index.html " class=" font-[800] hover:text-accent/50 transition-colors duration-200">Acceuil</a>
+          </li>
+          <li><a href="./jeu.html" class="text-accent font-[800]">Jeu</a></li>
+          <li><a href="./contact.html" class="font-[800] hover:text-accent/50 transition-colors duration-200">Contact</a>
+          </li>
+        </ul>
+        <button class="btn btn-primary btn-sm lg:btn-md p-2 lg:p-3" id="btn-lecture"><span class="volume-off"><svg
+              xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+              class="lucide lucide-volume-off preview-icon">
+              <path d="M16 9a5 5 0 0 1 .95 2.293" />
+              <path d="M19.364 5.636a9 9 0 0 1 1.889 9.96" />
+              <path d="m2 2 20 20" />
+              <path
+                d="m7 7-.587.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298V11" />
+              <path d="M9.828 4.172A.686.686 0 0 1 11 4.657v.686" />
+            </svg></span></button>
+        <audio id="soundtrack" src="/web3_final/assets/soundtrack-CobfASb4.mp3" loop></audio>
+      </div>
+    </header>
+    <main>
+      <div class="min-h-screen bg-black flex flex-col items-center lg:flex-row lg:justify-center lg:gap-16 lg:px-20">
+        <div class="pt-17 bg-black"><img src="/web3_final/assets/wewantyou-DhfJsH01.avif" alt=""></div>
+        <div class="text-white font-courier p-10 text-center lg:w-1/2 lg:text-2xl lg:items-center" id="texte-histoire">
+          <audio id="click" src="/web3_final/assets/click-DS__AE9P.mp3"></audio>
+          <p>À l'époque de la guerre froide, <span class="text-primary text-xl lg:text-3xl">Murkoff Corporation</span>
+            recrute des gens
+            à leur insu pour des expériences de <span class="text-primary text-xl lg:text-3xl">manipulation</span> et de
+            lavage de
+            cerveaux.</p><br>
+          <p>Dans la facilité de <span class="text-primary text-xl lg:text-3xl">Sinyala</span>, vous devrez accomplir des
+            tâches tout en
+            étant poursuivit par une population expérimentale dont leur unique but est de vous tuer.</p>
+        </div>
+      </div>
+      <!-- ligne a animer -->
+      <div class="border-t border-secondary w-full" id="ligne-reveal"></div>
+      <div class="flex justify-center bg-black" id="therapie">
+        <h2 class="font-bebas text-4xl text-primary pt-10 pb-10">Thérapies</h2>
+      </div>
+
+      <!-- Photoswipe -->
+      <div class="pswp-gallery grid grid-cols-2 md:grid-cols-3 lg:grid-cols-3 gap-2 bg-black" id="ma-galerie">
+
+        <!-- Image 1 -->
+        <a href="/web3_final//swipe/gameplay1.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay1.avif" alt="Station de police" class="w-full h-48 object-cover">
+        </a>
+
+        <!-- Image 2 -->
+        <a href="/web3_final//swipe/gameplay2.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay2.avif" alt="Laboratoire" class="w-full h-48 object-cover">
+        </a>
+
+        <!-- Image 3 -->
+        <a href="/web3_final//swipe/gameplay3.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay3.avif" alt="Prison" class="w-full h-48 object-cover">
+        </a>
+
+        <!-- Image 4 -->
+        <a href="/web3_final//swipe/gameplay4.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay4.avif" alt="Gameplay" class="w-full h-48 object-cover">
+        </a>
+
+        <!-- Image 5 -->
+        <a href="/web3_final//swipe/gameplay5.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay5.avif" alt="Gameplay" class="w-full h-48 object-cover">
+        </a>
+
+        <!-- Image 6 -->
+        <a href="/web3_final//swipe/gameplay6.avif" data-pswp-width="1920" data-pswp-height="1080">
+          <img src="/web3_final//swipe/gameplay6.avif" alt="Gameplay" class="w-full h-48 object-cover">
+        </a>
+
+      </div>
+
+      <div class="border-b border-secondary w-full pt-10 bg-black"></div>
+      <div class="pt-10 bg-black"></div>
+      <div class="flex justify-center bg-black">
+        <h2 class="font-bebas text-4xl text-primary pt-10">Contrôles</h2>
+      </div>
+      <div class="flex justify-center bg-black font-courier text-white/40">
+        <p>déplacements</p>
+      </div>
+      <div class="flex justify-center p-10 gap-20 bg-black">
+        <kbd class="kbd kbd-xl font-[800]">W</kbd><kbd class="kbd kbd-xl font-[800]">A</kbd><kbd
+          class="kbd kbd-xl font-[800]">s</kbd><kbd class="kbd kbd-xl font-[800]">D</kbd>
+      </div>
+      <p class="font-bebas text-4xl text-primary flex justify-center bg-black">le plus important</p>
+      <div class="flex justify-center bg-black font-courier text-white/40">
+        <p>courir</p>
+      </div>
+      <div class="bg-black flex justify-center pt-7 pb-10"><kbd class="kbd kbd-xl font-[800]">SHIFT</kbd></div>
+    </main>
+    <footer class="footer sm:footer-horizontal footer-center text-white/20 p-4 bg-black pt-10 font-courier">
+      <aside class="lg:flex">
+        <p>Projet étudiant réalisé par Delphine Gagnon.</p>
+        <p>Techniques d'intégration multimédia, Collège Montmorency.</p>
+        <p>Non affilié aux titulaires des droits.</p>
+      </aside>
+    </footer>
+
+  </body>
+
+</html>
