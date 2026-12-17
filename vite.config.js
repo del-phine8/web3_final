@@ -1,19 +1,21 @@
+
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite';
 
-// https://vite.dev/config/
 export default defineConfig({
-  base: './',
-   plugins: [
+  base: '/web3_final/',
+
+  plugins: [
     tailwindcss()
   ],
 
   devtools: {
-    // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
   },
 
   build: {
+    outDir: 'docs',
+
     rolldownOptions: {
       input: {
         accueil: 'index.html',
@@ -23,3 +25,4 @@ export default defineConfig({
     },
   },
 })
+
